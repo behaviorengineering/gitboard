@@ -52,3 +52,11 @@ MUST NOT copy skill bodies into the host unless links fail and the user approves
 MUST NOT edit the cursor-packs plugin checkout as if it were Gitboard-owned.
 MUST NOT dual-run pack-named `.cursor/` skill or rule symlinks alongside the plugin.
 MUST NOT overwrite unrelated working-tree changes when adding guidance files.
+
+## SonarCloud
+
+This repository is scanned by SonarCloud. The SonarCloud organization is `behaviorengineering`. The project key is `behaviorengineering_gitboard`.
+
+SonarCloud uses Autoscan (automatic analysis) on `main` and on pull requests. The quality gate requires new-code security rating A.
+
+This repository has no `providers/switchyard` submodule, so the Switchyard `sonar.exclusions` entry does not apply.
